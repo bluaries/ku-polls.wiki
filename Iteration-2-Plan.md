@@ -1,7 +1,7 @@
 ## Iteration 2 Plan
 **Goal**: To be added.
 ## Features
-To be Added.
+To be added.
 
 ## Acceptance Criteria
 To be added.
